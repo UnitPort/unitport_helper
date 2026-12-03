@@ -59,3 +59,9 @@ device.json
 .env.*
 *.pem
 *.key
+
+# The test suite is local development material and is not published.
+/tests/
+
+# Code-index tool output
+/graft/
