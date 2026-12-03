@@ -1,0 +1,61 @@
+# Python build / packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+dist-*/
+dist_*/
+.eggs/
+*.whl
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.test/
+
+# Local virtualenvs
+/.venv/
+/venv/
+/env/
+/t/
+
+# Logs and simulator output
+*.log
+logs/
+MUJOCO_LOG.TXT
+
+# Local test scratch (real-Isaac / online smoke runs)
+.scratch*
+_local_online_result.json
+
+# Editors, OS, agent tooling
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+.claude/
+.claude-flow/
+
+# Internal maintainer material, kept beside the code but never published:
+# the release ledger, the operator notes and the end-to-end harnesses that need
+# the private UnitPort monorepo (relay worker, desktop launcher, a real account).
+/PUBLISH.md
+/SETUP.md
+/scripts/
+
+# NEVER commit a real helper token or device identity (defense in depth — the
+# real ones live under the OS config dir, not here, but guard against accidents).
+token.json
+device.json
+*.secret
+.env
+.env.*
+*.pem
+*.key

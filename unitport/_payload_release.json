@@ -1,0 +1,5 @@
+{
+  "version": "0.0.160",
+  "payload": "ee6960eb83f00d5d:180",
+  "why": "The payload this package version ships. A node runs the finalizer from the installed wheel, so an edit to the payload reaches nobody until a new version is published. Bump the version first, then re-bless."
+}

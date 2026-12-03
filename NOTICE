@@ -1,0 +1,16 @@
+unitport — UnitPort local helper
+Copyright 2026 UnitPort
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes third-party software, shipped unmodified under
+unitport/remote_payload/third_party/:
+
+  rsl_rl/                    rsl-rl-lib 5.5.1
+                             Copyright (c) 2026, ETH Zurich
+                             Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES
+                             BSD-3-Clause — see rsl_rl/LICENSE.txt
+
+  unitport_isaaclab_rl_cfg/  rl_cfg.py, rnd_cfg.py, symmetry_cfg.py from Isaac Lab v3.0.0
+                             Copyright (c) 2022-2026, The Isaac Lab Project Developers
+                             BSD-3-Clause — see unitport_isaaclab_rl_cfg/LICENSE.txt

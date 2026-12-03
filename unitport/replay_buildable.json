@@ -1,0 +1,34 @@
+{
+ "schema": "unitport.replay_buildable/v1",
+ "about": "Tracked source; the helper wheel ships a byte copy (codegen/sync_helper_data.py). The policy observation rows each replay can rebuild: page = the in-page player (canvas.html buildObs), helper = the local review (sim_review.py build_obs). The one source both read; a row no list names is refused by name. needs / name_prefix_needs: what the helper must be handed to build a row, by name or by name prefix; a CNN image input counts as its ray__ term.",
+ "names": {
+  "base_ang_vel": ["page", "helper"],
+  "projected_gravity": ["page", "helper"],
+  "velocity_command": ["page", "helper"],
+  "joint_pos": ["page", "helper"],
+  "joint_vel": ["page", "helper"],
+  "last_action": ["page", "helper"],
+  "height_scan": ["page", "helper"],
+  "task_mode": ["page"],
+  "gait_clock": ["page"],
+  "gait_command": ["page"],
+  "motion_signal_branch": ["page"],
+  "task_nav_proprio": ["helper"]
+ },
+ "name_prefixes": {
+  "ray__": ["page", "helper"]
+ },
+ "sources": {
+  "constant": ["page", "helper"]
+ },
+ "source_prefixes": {
+  "_unitport_task_tracking_": ["page"],
+  "_unitport_task_mimic_": ["page"]
+ },
+ "needs": {
+  "height_scan": "terrain"
+ },
+ "name_prefix_needs": {
+  "ray__": "terrain"
+ }
+}

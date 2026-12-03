@@ -1,0 +1,4 @@
+# Store every file byte-for-byte: no end-of-line conversion on commit or checkout.
+# unitport/remote_payload/ is fingerprinted over its exact bytes and must match the
+# wheel and the platform's copy; any CRLF/LF rewrite by git would change it.
+* -text
