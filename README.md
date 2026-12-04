@@ -1,4 +1,4 @@
-# unitport — UnitPort local helper
+# # UnitPort — Local GPU Connector for Robot Learning
 
 [![PyPI](https://img.shields.io/pypi/v/unitport.svg)](https://pypi.org/project/unitport/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
